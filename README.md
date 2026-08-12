@@ -13,12 +13,17 @@ I am especially enthusiastic about blockchain when it is used as infrastructure 
 - **Evidence-backed automation:** deterministic calculations, cited outputs, reproducible tests, and honest failure states.
 
 ```mermaid
-flowchart LR
-  P["Real product problem"] --> A["AI-assisted analysis"]
-  A --> E["Evidence and deterministic checks"]
-  E --> G["Policy and human approval"]
-  G --> S["Auditable product action"]
-  B["Blockchain when verification or ownership helps"] -.-> E
+flowchart TB
+  R["Raghav — governed product builder"]
+  R --> T["Tender Export OS<br/>12-agent workflow · evidence ledger · approval desk"]
+  R --> C["Credity / CredVerse<br/>issuer · holder wallet · recruiter verification"]
+  R --> A["AegisQuant<br/>13-agent research graph · deterministic risk · simulation"]
+  R --> S["RStack<br/>product, engineering, QA, security, release specialists"]
+  R --> F["Fitness Hub AI<br/>member app · owner admin · shared API · AI assistance"]
+  R --> L["LeakProof AI<br/>document ingestion · reconciliation · evidence · review"]
+  C -.->|"verifiable credentials"| B["Blockchain and user-controlled trust"]
+  A -.->|"tamper-evident receipts"| B
+  T -.->|"append-only events"| B
 ```
 
 ## Selected projects
