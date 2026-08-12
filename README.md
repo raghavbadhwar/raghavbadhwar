@@ -1,12 +1,25 @@
 # Raghav Badhwar
 
+![Governed AI, verifiable systems, and local-first product building](assets/portfolio-banner.png)
+
 I build product systems where AI must be useful, inspectable, and bounded. My work spans governed agents, local-first software, research infrastructure, and evidence-backed automation across Python, TypeScript, and Swift.
+
+I am especially enthusiastic about blockchain when it is used as infrastructure rather than spectacle: verifiable credentials, tamper-evident records, programmable ownership, and user-controlled digital identity. I enjoy connecting those primitives with thoughtful product design and governed AI—while staying honest about custody, privacy, security, and what still requires human trust.
 
 ## What I build
 
 - **Governed AI:** explicit authority, approval gates, audit trails, and human escalation.
 - **Product systems:** usable workflows that connect interfaces, services, data, and operational constraints.
 - **Evidence-backed automation:** deterministic calculations, cited outputs, reproducible tests, and honest failure states.
+
+```mermaid
+flowchart LR
+  P["Real product problem"] --> A["AI-assisted analysis"]
+  A --> E["Evidence and deterministic checks"]
+  E --> G["Policy and human approval"]
+  G --> S["Auditable product action"]
+  B["Blockchain when verification or ownership helps"] -.-> E
+```
 
 ## Selected projects
 
@@ -21,7 +34,7 @@ I build product systems where AI must be useful, inspectable, and bounded. My wo
 
 ## Core technologies
 
-Python · TypeScript · React · Node.js · FastAPI · PostgreSQL · Supabase · Swift · SwiftUI · macOS
+Python · TypeScript · React · Node.js · FastAPI · PostgreSQL · Supabase · Swift · SwiftUI · macOS · Solidity · Ethereum · Solana
 
 ## Operating principles
 
